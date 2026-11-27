@@ -9,8 +9,8 @@ deterministic: the same bytes on every run.
 
 import os
 
-# One word for the boss: Meeting — that is where he lives.
-TEXT = "Meeting"
+# One word for the boss: Unbossible — impossible, with the boss inside it.
+TEXT = "Unbossible"
 
 
 def main() -> None:
